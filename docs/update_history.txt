@@ -269,3 +269,4 @@
 2026-12-12 22:03 JST | 医療用医薬品供給状況（令和８年12月11日現在） | 16479 品目 | https://www.mhlw.go.jp/content/10800000/261211iyakuhinkyoukyu.xlsx
 2026-12-13 19:56 JST | 医療用医薬品供給状況（令和８年12月11日現在） | 16479 品目 | https://www.mhlw.go.jp/content/10800000/261211iyakuhinkyoukyu.xlsx
 2026-12-14 20:42 JST | 医療用医薬品供給状況（令和８年12月11日現在） | 16479 品目 | https://www.mhlw.go.jp/content/10800000/261211iyakuhinkyoukyu.xlsx
+2026-12-16 02:44 JST | 医療用医薬品供給状況（令和８年12月15日現在） | 16501 品目 | https://www.mhlw.go.jp/content/10800000/261215iyakuhinkyoukyu.xlsx
